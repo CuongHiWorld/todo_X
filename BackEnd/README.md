@@ -1,0 +1,2 @@
+username: cuongnv23yame_db_user
+passwood: zxcvbnmasdfghjkl123456
